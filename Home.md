@@ -4,20 +4,20 @@ Clone this Fork
 
 **Schritt 1**
 
-*Installing the Linux Header*
+*installing the Linux Header*
 ```
 sudo apt install -y g++ linux-headers cmake libelf-dev pkg-config
 ```
 
 **Step 2**
 
-*Installing dependencies*
+*installing dependencies*
 ```
 sudo apt install liblua5.1-dev libtbb-dev libjsoncpp-dev libb64-dev glibc-source libc-ares-dev libjq-dev libgrpc++-dev protobuf-compiler-grpc libcurl4-3. openssl-dev libssl-dev -y
 ```
 **Step 3**
 
-*Creating build-folder*
+*creating build-folder*
 ```
 mkdir sysdig/build && cd sysdig/build
 ```
