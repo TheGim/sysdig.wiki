@@ -24,7 +24,9 @@ mkdir sysdig/build && cd sysdig/build
 ***Step 4***
 
 *Running cmake script with following parameters*
-```cmake -DUSE_BUNDLED_DEPS=Off ..```
+```
+cmake -DUSE_BUNDLED_DEPS=Off ..
+```
 
 **Step 5**
 
